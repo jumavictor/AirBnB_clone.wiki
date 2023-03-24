@@ -1,0 +1,1 @@
+# ![](https://github.com/wendymunyasi/AirBnB_clone/blob/master/web_static/images/icon.png)
